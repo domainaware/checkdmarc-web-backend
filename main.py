@@ -23,7 +23,7 @@ for var in required_environment_variables:
         missing_required_environment_variables.append(var)
 if len(missing_required_environment_variables):
     print(
-        f"The following required environment variables are missing: {",".join(missing_required_environment_variables)}"
+        f"The following required environment variables are missing: {','.join(missing_required_environment_variables)}"
     )
     exit(1)
 
