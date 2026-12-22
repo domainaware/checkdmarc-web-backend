@@ -8,9 +8,9 @@ latest release is the one marked "Latest" on the
 Fixes are not backported to earlier versions, so check that a problem still
 happens in the latest release before reporting it.
 
-This policy covers the code in this repository, not the
-[domaincheckup.net](https://domaincheckup.net) website, which runs the latest
-release.
+This policy covers the code in this repository, not the deployed copy of the
+backend that serves the [domaincheckup.net](https://domaincheckup.net) website.
+That copy runs the latest release.
 
 | Version                | Supported |
 | ---------------------- | --------- |
